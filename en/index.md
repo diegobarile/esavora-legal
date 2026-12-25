@@ -1,15 +1,26 @@
-[Italiano](../)
+---
+lang: en-US
+title: "Esavora Privacy Policy"
+---
+
+[Italiano](../) · **English** · [Français](../fr/) · [Español](../es/) · [Deutsch](../de/) · [Português](../pt/)
 
 # Esavora Privacy Policy
 
-## Game data
+This policy applies to Esavora for Android. The developer’s privacy contact is [esavora.game@gmail.com](mailto:esavora.game@gmail.com).
 
-Esavora for Android stores your preferences and match history on your device. It uses your match history to show statistics. Games against the computer are processed on your device. The app does not require an account or send this data to the developer. It does not include advertising or analytics tools.
+## Data handled by the app
+
+Esavora stores language and difficulty preferences and match data, including the game mode, moves, timestamps, and results. The app uses this data to remember settings, keep match history, and show statistics. Games against the computer are processed on your device. The app does not require an account, include advertising or analytics tools, or send this data to the developer. The developer does not sell user data.
+
+## Security and backup
+
+Android stores game data in the app’s private storage and controls access to it. Esavora allows system backups. Depending on your device settings, Android may include preferences and match history in a backup managed by Google or transfer them when you move to another device. The developer does not receive these copies. You can control backup through Android settings.
 
 ## Retention and deletion
 
-Preferences and match history are stored in the app’s private storage on your device until you clear the app’s data in Android settings or uninstall the app. Android backup is enabled for Esavora. Depending on your device settings, Android may include this data in a backup and restore it later. You can manage backups in Android settings.
+Local copies stay on your device until you clear the app’s data in Android settings or uninstall Esavora. The system may retain and restore an existing backup. You can manage backups separately through Android’s backup settings.
 
 ## Contact
 
-For privacy questions, contact the developer of Esavora at [esavora.game@gmail.com](mailto:esavora.game@gmail.com). Your email address and the contents of your message are used to handle and respond to your request.
+If you email the privacy contact, the developer receives your email address, message, and any attachments through Gmail to handle your inquiry. Access to correspondence is protected by the email account. You can use the same address to request deletion of correspondence. The developer handles these requests subject to any applicable retention obligations. Correspondence is kept for as long as needed to handle the inquiry, subject to applicable legal obligations.
