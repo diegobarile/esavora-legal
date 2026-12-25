@@ -1,9 +1,8 @@
 ---
+layout: privacy
 lang: de-DE
 title: "Datenschutzerklärung für Esavora"
 ---
-
-[Italiano](../) · [English](../en/) · [Français](../fr/) · [Español](../es/) · **Deutsch** · [Português](../pt/)
 
 # Datenschutzerklärung für Esavora
 

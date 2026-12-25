@@ -1,9 +1,8 @@
 ---
+layout: privacy
 lang: it-IT
 title: "Informativa sulla privacy di Esavora"
 ---
-
-**Italiano** · [English](en/) · [Français](fr/) · [Español](es/) · [Deutsch](de/) · [Português](pt/)
 
 # Informativa sulla privacy di Esavora
 

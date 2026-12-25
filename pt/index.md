@@ -1,9 +1,8 @@
 ---
+layout: privacy
 lang: pt-PT
 title: "Política de privacidade do Esavora"
 ---
-
-[Italiano](../) · [English](../en/) · [Français](../fr/) · [Español](../es/) · [Deutsch](../de/) · **Português**
 
 # Política de privacidade do Esavora
 

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="{{ page.lang | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} | Esavora</title>
+  <link rel="icon" type="image/png" href="{{ '/assets/esavora.png' | relative_url }}">
+  <style>
+    :root {
+      color-scheme: light;
+      font: 100%/1.6 system-ui, sans-serif;
+      color: #242a24;
+      background: #fcfcf8;
+    }
+
+    body { margin: 0; }
+    .page-header { background: #fff; border-bottom: 1px solid #dce2d8; }
+    .header-inner, main { max-width: 48rem; margin-inline: auto; padding-inline: 1.25rem; }
+    .header-inner { padding-block: 1.1rem; }
+    .brand { display: flex; align-items: center; gap: .75rem; font-size: 1.5rem; font-weight: 700; }
+    .brand img { border-radius: .65rem; }
+    .language-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .9rem; }
+    .language-nav a {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      padding: .3rem .6rem;
+      border: 1px solid #dce2d8;
+      border-radius: .45rem;
+      text-decoration: none;
+    }
+    .language-nav img { object-fit: cover; border: 1px solid #dce2d8; }
+    .language-nav a:hover, .language-nav a[aria-current="page"] { background: #e8f0e5; }
+    .language-nav a[aria-current="page"] { border-color: #52714d; font-weight: 700; }
+    a { color: #285428; }
+    a:focus-visible { outline: 2px solid #285428; outline-offset: 3px; }
+    main { padding-block: 1.5rem 3rem; overflow-wrap: anywhere; }
+    h1 { font-size: clamp(1.65rem, 5vw, 2.25rem); }
+    h2 { font-size: 1.25rem; margin-top: 1.65em; }
+    h1, h2 { line-height: 1.25; }
+    li + li { margin-top: .35rem; }
+  </style>
+</head>
+<body>
+  {% assign languages = "it-IT|it|Italiano|/,en-US|us|English|/en/,fr-FR|fr|Français|/fr/,es-ES|es|Español|/es/,de-DE|de|Deutsch|/de/,pt-PT|pt|Português|/pt/" | split: "," %}
+  <header class="page-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img src="{{ '/assets/esavora.png' | relative_url }}" width="44" height="44" alt="">
+        <span>Esavora</span>
+      </div>
+      <nav class="language-nav">
+        {% for language in languages %}
+          {% assign fields = language | split: "|" %}
+          {% assign flag_path = '/assets/flags/' | append: fields[1] | append: '.png' %}
+          <a href="{{ fields[3] | relative_url }}" lang="{{ fields[0] }}" hreflang="{{ fields[0] }}"{% if page.lang == fields[0] %} aria-current="page"{% endif %}>
+            <img src="{{ flag_path | relative_url }}" width="22" height="15" alt="">
+            {{ fields[2] | escape }}
+          </a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>
